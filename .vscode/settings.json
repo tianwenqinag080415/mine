@@ -1,0 +1,23 @@
+{
+  // 2. 默认格式化器设为 Prettier
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // Markdown 文件明确使用 Prettier
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  // C/C++ 文件仍使用 C/C++ 扩展的格式化器，不受上面的全局默认值影响
+  "[c]": {
+    "editor.defaultFormatter": "ms-vscode.cpptools"
+  },
+  "[cpp]": {
+    "editor.defaultFormatter": "ms-vscode.cpptools"
+  },
+
+  // 3. 保存时自动格式化
+  "editor.formatOnSave": true,
+
+  // 4. 失焦时自动保存
+  "files.autoSave": "onFocusChange"
+}
